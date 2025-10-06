@@ -215,7 +215,7 @@ Represents an individual INMET weather station.
 | `is_operating` | `bool` | Current operational status |
 | `operate_since` | `str` | Start date of operation |
 | `operated_until` | `str` | End date (if discontinued) |
-| `type_of_operation` | `Literal["Automatic", "Traditional"]` | Station type |
+| `type_of_operation` | `Literal["Automatic", "Traditional"]` | Type of data collection method |
 
 #### Methods
 
